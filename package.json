@@ -1,0 +1,1 @@
+{"description":"FAKEFRAME — one painting in every gallery is fake: find the forger's tells. 108 paintings, 18 galleries, 14 tells, 918 differences.","license":"MIT","name":"fakeframe","private":true,"scripts":{"dossier":"mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts","serve":"node serve.ts","shots":"node shots.mjs","test":"node test.mjs"},"type":"module","version":"1.0.0"}

@@ -1,0 +1,40 @@
+/* FAKEFRAME stage: a dark gallery wall, the canvas centred like a
+   hung painting. The game itself is one 1280x800 canvas that scales
+   to the window while keeping its aspect. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: #14100d;
+  background-image: radial-gradient(120% 90% at 50% 0%, #2a211a 0%, #14100d 62%);
+  font-family: Georgia, 'Times New Roman', serif;
+}
+#stage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px;
+}
+#game {
+  width: min(1280px, 98vw, calc(98vh * 1.6));
+  height: auto;
+  aspect-ratio: 1280 / 800;
+  display: block;
+  border-radius: 6px;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.75), 0 0 0 1px #3a2e20;
+  cursor: crosshair;
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+}
+#fallback {
+  color: #8a7a63;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  margin: 0;
+  text-align: center;
+}
